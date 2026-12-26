@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VirusBlock — Offline AI Antivirus &amp; Privacy Shield by Black Cow</title>
+  <style>
+    :root {
+      --bg: #071124;
+      --card: #0F203E;
+      --border: #1F3864;
+      --cobalt: #1D63ED;
+      --cobalt-deep: #0E3FA6;
+      --mint: #10E8A2;
+      --cyan: #22D3EE;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 36px 20px 64px; }
+    .hero {
+      background: linear-gradient(155deg, var(--cobalt), var(--cobalt-deep));
+      border: 1px solid rgba(59, 130, 246, 0.55);
+      border-radius: 24px;
+      padding: 36px 28px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(7, 17, 36, 0.45);
+      border: 1px solid rgba(16, 232, 162, 0.55);
+      color: var(--mint);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 10px; font-size: 34px; letter-spacing: -0.5px; }
+    .subtitle { margin: 0 0 22px; color: rgba(248, 250, 252, 0.9); font-size: 16px; max-width: 640px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 20px;
+      border-radius: 999px;
+    }
+    .btn-primary { background: var(--mint); color: #071124; }
+    .btn-outline { border: 1px solid rgba(248, 250, 252, 0.45); color: var(--text); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 16px; color: var(--cyan); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--cyan); text-decoration: none; margin-right: 16px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge">100% ON-DEVICE AI • BY BLACK COW</div>
+      <h1>VirusBlock: Antivirus &amp; Shield</h1>
+      <p class="subtitle">
+        Fast, private Android malware protection that works even in Airplane Mode. Scan apps, downloaded APKs,
+        UPI/phishing links, and sensitive permissions locally—with zero ads and zero cloud file uploads.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-outline" href="terms.html">Terms &amp; Subscriptions</a>
+        <a class="btn btn-outline" href="mailto:fuelinspiration@gmail.com">Contact Support</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>Offline AI Virus Scan</h2>
+        <p>On-device LiteRT neural analysis combined with verified Ed25519-signed SHA-256 threat signatures.</p>
+      </div>
+      <div class="card">
+        <h2>UPI &amp; Phishing Scam Shield</h2>
+        <p>Inspect suspicious SMS links, fake banking domains, and QR payment codes offline before tapping.</p>
+      </div>
+      <div class="card">
+        <h2>Plain-English Privacy Radar</h2>
+        <p>Spot apps accessing SMS, microphone, contacts, or screen overlay controls with clear risk explanations.</p>
+      </div>
+      <div class="card">
+        <h2>AES-256 Local Quarantine</h2>
+        <p>Isolate suspicious files inside hardware-backed Android Keystore encryption on your own device.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© 2026 Black Cow • Package ID: <code>com.blackcow.virusblock</code></div>
+      <div>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:fuelinspiration@gmail.com">fuelinspiration@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

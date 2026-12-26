@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VirusBlock by Black Cow</title>
+  <style>
+    :root {
+      --bg: #071124;
+      --card: #0F203E;
+      --border: #1F3864;
+      --mint: #10E8A2;
+      --cyan: #22D3EE;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 36px 20px 64px; }
+    .top { margin-bottom: 24px; }
+    .top a { color: var(--cyan); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .meta { color: var(--mint); font-size: 13px; margin-bottom: 24px; font-weight: 600; }
+    h2 { margin: 24px 0 8px; font-size: 18px; color: var(--cyan); }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    ul { padding-left: 20px; }
+    code { color: var(--text); background: rgba(7, 17, 36, 0.7); padding: 2px 6px; border-radius: 6px; }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top"><a href="index.html">← Back to VirusBlock</a></div>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 26, 2026 • App: VirusBlock (com.blackcow.virusblock) • Developer: Black Cow</div>
+
+      <p>
+        VirusBlock ("we", "our", "the App") is built by <strong>Black Cow</strong> with a zero-exfiltration,
+        on-device security architecture. This policy explains what data VirusBlock accesses on your device, why it is
+        used, and how you stay in full control.
+      </p>
+
+      <h2>1. Data We Do NOT Collect or Upload</h2>
+      <ul>
+        <li><strong>No Cloud Scanning:</strong> Installed app lists, APK files, storage documents, SHA-256 hashes, scan logs, SMS/WhatsApp text checked in Link Guard, and QR/UPI scan contents are processed <strong>100% locally on your Android device</strong> and are never uploaded to Black Cow servers.</li>
+        <li><strong>No Ads or Tracking SDKs:</strong> VirusBlock contains zero third-party advertising networks, zero behavioral analytics SDKs, and zero telemetry trackers.</li>
+      </ul>
+
+      <h2>2. Permissions &amp; Why They Are Needed</h2>
+      <ul>
+        <li><code>QUERY_ALL_PACKAGES</code>: Required for core antivirus functionality to inspect installed apps, permissions, signing certificates, and malware signatures locally on-device.</li>
+        <li><code>MANAGE_EXTERNAL_STORAGE</code> (Optional): Requested only if you initiate a Full Storage deep scan for suspicious APKs or files in folders such as Downloads. Manual Quick App Scan works without this permission.</li>
+        <li><code>POST_NOTIFICATIONS</code> (Optional): Used solely to display local threat alerts on your device.</li>
+        <li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>: Used exclusively to download static, Ed25519-signed offline threat signature updates over HTTPS and to communicate with Google Play Billing / optional Google Sign-In.</li>
+      </ul>
+
+      <h2>3. Optional Gmail / Google Sign-In</h2>
+      <p>
+        Signing in with a Google / Gmail account is completely optional—you may use VirusBlock without an account.
+        If you choose to sign in via Android Credential Manager, Google verifies your identity and returns your display
+        name and email address locally to the App. This information is stored <strong>only on your device</strong>
+        encrypted with Android Keystore AES-256-GCM and is never transmitted to any external Black Cow backend.
+      </p>
+
+      <h2>4. Google Play Billing &amp; Subscriptions</h2>
+      <p>
+        Paid subscriptions (VirusBlock Pro) are processed entirely by <strong>Google Play Billing</strong>. We do not
+        see, collect, or store your credit card, UPI, or banking details. Subscription status is queried directly from
+        Google Play Services and cached locally using Android Keystore AES-256-GCM for offline reliability.
+      </p>
+
+      <h2>5. Local Storage, Security &amp; Encryption</h2>
+      <ul>
+        <li>Quarantined files are isolated in app-private storage, stripped of executable extensions, and encrypted with Android Keystore AES-256-GCM.</li>
+        <li>Scan history and allowlist preferences are excluded from Android cloud backups and device transfers (<code>allowBackup="false"</code>).</li>
+      </ul>
+
+      <h2>6. Deleting Your Account &amp; Data</h2>
+      <p>
+        Because all VirusBlock data stays locally on your phone, you can sign out and permanently erase all data
+        instantly at any time:
+      </p>
+      <ul>
+        <li>Open <strong>VirusBlock → Settings → Delete Account &amp; Erase Local Data</strong>. This clears your Google Credential Manager session, Quarantine Vault files, local scan history, allowlist, billing cache, and encrypted preferences immediately.</li>
+        <li>Uninstalling VirusBlock also removes all app-private data from your device.</li>
+        <li>If you have any data deletion or privacy questions, email us at <a href="mailto:fuelinspiration@gmail.com">fuelinspiration@gmail.com</a>.</li>
+      </ul>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        VirusBlock does not knowingly collect personal information from children under 13 (or under 18 where parental
+        consent is required under India's DPDP Act). No user data is collected on Black Cow servers.
+      </p>
+
+      <h2>8. Contact &amp; Security Disclosure</h2>
+      <p>
+        Developer: <strong>Black Cow</strong><br />
+        Support &amp; Security Contact: <a href="mailto:fuelinspiration@gmail.com">fuelinspiration@gmail.com</a>
+      </p>
+    </article>
+  </div>
+</body>
+</html>
